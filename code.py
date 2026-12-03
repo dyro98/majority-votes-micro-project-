@@ -5,4 +5,8 @@ def count_votes(votes, low, high, candidate):
         if votes[i] == candidate:
             count = count + 1
     return count
-
+# Divide and Conquer function to find the majority candidate
+def find_majority(votes, low, high):
+    # Base case: If there is only 1 vote, return that candidate
+    if low == high:
+        return votes[low]
