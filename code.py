@@ -10,3 +10,11 @@ def find_majority(votes, low, high):
     # Base case: If there is only 1 vote, return that candidate
     if low == high:
         return votes[low]
+        # 1. DIVIDE: Find the middle index and split into two halves
+    mid = (low + high) // 2
+    left_cand = find_majority(votes, low, mid)
+    right_cand = find_majority(votes, mid + 1, high)
+
+    # If both halves give the same candidate, return it
+    if left_cand == right_cand:
+        return left_cand
