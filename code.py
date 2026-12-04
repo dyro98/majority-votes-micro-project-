@@ -33,9 +33,6 @@ def find_majority(votes, low, high):
 n = int(input("Enter number of votes: "))
 votes = input("Enter the votes separated by space (e.g., A B A A C A A): ").split()
 
-if any(v.strip() == "" for v in votes):
-    print("Invalid input: Candidate identifiers cannot be blank.")
-    exit()
 result = find_majority(votes, 0, n - 1)
 
 if result != None:
